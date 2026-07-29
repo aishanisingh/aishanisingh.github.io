@@ -469,7 +469,7 @@ svg.btn-icon {
 .about-image {
     display: flex;
     justify-content: center;
-    align-items: flex-start;
+    align-items: center;
 }
 
 .image-wrapper {
@@ -490,6 +490,7 @@ svg.btn-icon {
 }
 
 .profile-img {
+    display: block;
     width: 280px;
     height: auto;
     border-radius: 20px;
