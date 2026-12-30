@@ -403,6 +403,19 @@ article .when {
 
     .home .doodle {
         width: clamp(84px, 16vh, 170px);
+        margin-bottom: clamp(8px, 2vh, 28px);
+    }
+
+    .home h1 {
+        margin-bottom: clamp(8px, 1.8vh, 24px);
+    }
+
+    .home p + p {
+        margin-top: clamp(7px, 1.3vh, 18px);
+    }
+
+    .home .stickers {
+        margin-top: clamp(10px, 2.2vh, 36px);
     }
 
     .home .social {
@@ -416,7 +429,7 @@ article .when {
 }
 
 /* Very small screens: keep the words, drop the toys. */
-@media (max-height: 580px) and (max-width: 1159px), (max-height: 640px) and (max-width: 680px), (max-height: 830px) and (max-width: 359px), (max-height: 662px) and (max-width: 389px), (max-height: 675px) and (max-width: 374px), (max-height: 500px) {
+@media (max-height: 660px) and (min-width: 681px) and (max-width: 1159px), (max-height: 640px) and (max-width: 680px), (max-height: 830px) and (max-width: 359px), (max-height: 662px) and (max-width: 389px), (max-height: 675px) and (max-width: 374px), (max-height: 500px) {
     .home .stickers {
         display: none;
     }
@@ -428,7 +441,7 @@ article .when {
     }
 }
 
-@media (max-height: 500px) and (max-width: 389px), (max-height: 565px) and (max-width: 359px) {
+@media (max-height: 500px) and (max-width: 429px), (max-height: 585px) and (max-width: 359px) {
     html {
         font-size: 15.5px;
         line-height: 1.35;
