@@ -3,23 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aishani Singh</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <meta name="description" content="CS undergraduate at Carnegie Mellon. Research at the Robotics Institute's AUTON Lab, founding engineer at Pear VC, and a long-running interest in writing, policy, and accessible technology.">
+    <title>aishani singh</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
+    <meta name="description" content="CS undergraduate at carnegie mellon. builds things with AI, with experience in startups, machine learning research, and accessibility policy.">
     <link rel="canonical" href="https://aishanisingh.github.io/">
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://aishanisingh.github.io/">
-    <meta property="og:title" content="Aishani Singh">
-    <meta property="og:description" content="CS undergraduate at Carnegie Mellon. Research at the Robotics Institute's AUTON Lab, founding engineer at Pear VC, and a long-running interest in writing, policy, and accessible technology.">
-    <meta property="og:image" content="https://aishanisingh.github.io/images/profile-photo.jpg">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Aishani Singh">
-    <meta name="twitter:description" content="CS undergraduate at Carnegie Mellon. Research at the Robotics Institute's AUTON Lab, founding engineer at Pear VC, and a long-running interest in writing, policy, and accessible technology.">
-    <meta name="twitter:image" content="https://aishanisingh.github.io/images/profile-photo.jpg">
+    <meta property="og:title" content="aishani singh">
+    <meta property="og:description" content="CS undergraduate at carnegie mellon. builds things with AI, with experience in startups, machine learning research, and accessibility policy.">
+    <meta property="og:image" content="https://aishanisingh.github.io/images/doodle.png">
+    <meta name="twitter:card" content="summary">
 
     <!-- JSON-LD Person schema -->
     <script type="application/ld+json">
@@ -28,16 +22,12 @@
         "@type": "Person",
         "name": "Aishani Singh",
         "url": "https://aishanisingh.github.io/",
-        "image": "https://aishanisingh.github.io/images/profile-photo.jpg",
+        "image": "https://aishanisingh.github.io/images/doodle.png",
         "jobTitle": "Student, Researcher & Engineer",
-        "description": "CS undergraduate at Carnegie Mellon. Researches vision-language models at the AUTON Lab, builds early-stage products as a founding engineer, and works on writing, policy, and accessible technology.",
-        "alumniOf": {
+        "description": "CS undergraduate at Carnegie Mellon. Builds things with AI, with experience in startups, machine learning research, and accessibility policy.",
+        "affiliation": {
             "@type": "CollegeOrUniversity",
             "name": "Carnegie Mellon University, School of Computer Science"
-        },
-        "affiliation": {
-            "@type": "Organization",
-            "name": "Carnegie Mellon Robotics Institute, AUTON Lab"
         },
         "sameAs": [
             "https://github.com/aishanisingh",
@@ -46,347 +36,43 @@
         ]
     }
     </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=43">
+    <link rel="preload" href="fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/reenie-beanie.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css?v=82">
 </head>
-<body>
-    <!-- Background effects -->
-    <div class="blob-container">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="nav">
-        <div class="nav-inner">
-            <a href="#" class="nav-logo">AS</a>
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#experience">Experience</a>
-                <a href="#research">Work</a>
-                <a href="#misc">Beyond</a>
-                <a href="#contact">Contact</a>
-                <a href="https://drive.google.com/file/d/1XOdCAPoCZfWrrtlHUv7fLicb7JmLMq67/view?usp=sharing" class="nav-resume" target="_blank">CV</a>
-            </div>
-            <button class="nav-toggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+<body class="home">
+    <nav aria-label="Pages">
+        <a href="index.html" aria-current="page">home</a>
+        <a href="experience.html">experience</a>
+        <a href="research.html">research</a>
+        <a href="beyond.html">beyond</a>
     </nav>
 
-    <!-- Mobile Menu -->
-    <div class="mobile-menu">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#research">Work</a>
-        <a href="#misc">Beyond</a>
-        <a href="#contact">Contact</a>
-        <a href="https://drive.google.com/file/d/1XOdCAPoCZfWrrtlHUv7fLicb7JmLMq67/view?usp=sharing" class="nav-resume" target="_blank">CV</a>
-    </div>
+    <main>
+        <img class="doodle" src="images/doodle.svg?v=4" alt="Doodle of a girl with long wavy hair, smiling and working on a laptop covered in stickers" width="484" height="396">
+        <h1>Aishani Singh</h1>
+        <p>I'm a computer science student at Carnegie Mellon. I build things with <span class="caps">AI</span>, and I care a lot about who ends up using them. One of my first projects was a prototype for smart glasses that describe the world to people who can't see it.</p>
+        <p>Last summer I was a founding engineer in Pear <span class="caps">VC</span>'s first Prime cohort. Next summer I'll be a machine learning engineer intern at Atoms. I've also worked on accessibility policy in the California State Senate.</p>
 
-    <main class="main">
-        <!-- Hero Section -->
-        <section class="hero" id="hero">
-            <div class="hero-content">
-                <p class="hero-greeting">Hi, I'm</p>
-                <h1 class="hero-name">Aishani Singh!</h1>
-                <h2 class="hero-tagline">I build things with AI, and I care a lot about who ends up using them.</h2>
-                <p class="hero-description">
-                    I'm a CS undergrad at Carnegie Mellon. I do research on vision-language models at the AUTON Lab, and I spent this past summer as a founding engineer in Pear VC's first Prime cohort. Before that I ran a student newsroom and worked on accessibility policy in the California State Senate. What connects all of it is an interest in technology that actually reaches the people it was built for.
-                </p>
-                <div class="hero-cta">
-                    <a href="#research" class="btn btn-primary">
-                        <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
-                        See My Work
-                    </a>
-                    <a href="https://github.com/aishanisingh" target="_blank" class="btn btn-secondary">
-                        <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                        GitHub
-                    </a>
-                    <a href="#contact" class="btn btn-secondary">
-                        <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                        Get In Touch
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section class="section" id="about">
-            <h2 class="section-heading"><span class="section-number">01.</span> About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>
-                        I'm an undergraduate at Carnegie Mellon's School of Computer Science and
-                        a research assistant at the Robotics Institute's AUTON Lab. I work on
-                        vision-language models, and on making those systems easier to correct and
-                        steer for people who don't code (in our case, medics).
-                    </p>
-                    <p>
-                        I started building AI in high school and have since worked on research at
-                        Georgia Tech, Harvard, and UC Berkeley. This past summer I was a founding
-                        engineer in Pear VC's inaugural Prime cohort, one of twenty selected from
-                        more than 500 applicants, building the tools their investors use to find
-                        and evaluate companies.
-                    </p>
-                    <blockquote class="pull">
-                        Research, writing, and policy have always felt like the same instinct to
-                        me. Work out how something actually functions, then make it legible to
-                        whoever has to live with it.
-                    </blockquote>
-                    <p>
-                        Before CMU I ran a 70-person newsroom, spent a summer in the California
-                        State Senate working on accessibility and inclusive-housing policy, and
-                        spent a lot of evenings in a theatre. All of it still shapes what I
-                        want to build. The projects I'm proudest of started from a person rather
-                        than a paper: smart glasses that describe the world to blind users, a
-                        translator that lets two people talk across a language barrier in real
-                        time.
-                    </p>
-                    <p>
-                        These days I split my time between the lab, early-stage startups, and the
-                        entrepreneurship community at CMU. If you're working on something in AI,
-                        accessibility, or the policy side of either, or you're building a company
-                        and want a thought partner, I'd love to hear from you.
-                    </p>
-                    <p>Areas I'm focused on:</p>
-                    <ul class="tech-list">
-                        <li>Vision-Language Models</li>
-                        <li>Probabilistic Modeling</li>
-                        <li>Agentic AI</li>
-                        <li>3D Machine Learning</li>
-                        <li>Responsible ML</li>
-                        <li>AI Accessibility</li>
-                    </ul>
-                </div>
-                <div class="about-image">
-                    <div class="image-wrapper">
-                        <img src="images/profile-photo.jpg" alt="Aishani Singh" class="profile-img">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section class="section" id="experience">
-            <h2 class="section-heading"><span class="section-number">02.</span> Experience</h2>
-            <div class="experience-container">
-                <div class="experience-tabs">
-                    <button class="tab-btn active" data-tab="0">Pear VC</button>
-                    <button class="tab-btn" data-tab="1">CMU</button>
-                    <button class="tab-btn" data-tab="2">Harvard</button>
-                    <button class="tab-btn" data-tab="3">Georgia Tech</button>
-                    <button class="tab-btn" data-tab="4">Berkeley</button>
-                </div>
-                <div class="experience-content">
-                    <div class="experience-panel active" data-panel="0">
-                        <h3 class="experience-title">Founding Engineer <span class="experience-company">@ Pear VC, Pear Prime</span></h3>
-                        <p class="experience-date">May 2026 – Jul 2026 · Menlo Park, CA</p>
-                        <ul class="experience-list">
-                            <li>Selected as one of twenty Founding Engineers for Pear VC's inaugural Prime program, from a pool of 500+ applicants.</li>
-                            <li>Worked directly alongside Pear's investors to build the firm's internal tooling, including a system that mines their proprietary deal-flow data to surface and evaluate startups earlier.</li>
-                            <li>Spent the summer inside the early-stage world, sitting in on pitches and watching how investment decisions actually get made.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-panel" data-panel="1">
-                        <h3 class="experience-title">Research Assistant <span class="experience-company">@ CMU Robotics Institute, AUTON Lab</span></h3>
-                        <p class="experience-date">Jan 2026 – Present · Pittsburgh, PA</p>
-                        <ul class="experience-list">
-                            <li>Technical point of contact for the AirLab vision-language model team, owning how we benchmark architectures across masking, video understanding, and multimodal reasoning for the DARPA Triage Challenge.</li>
-                            <li>Designing no-code annotation interfaces so medics can give structured feedback to medical AI without writing a line of code. It's the part of the work I care most about.</li>
-                            <li>Building Bayesian network models for the lab's probabilistic reasoning research.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-panel" data-panel="2">
-                        <h3 class="experience-title">Research Assistant <span class="experience-company">@ Harvard SEAS, Vijay Reddi Lab</span></h3>
-                        <p class="experience-date">Jun 2024 – Aug 2024</p>
-                        <ul class="experience-list">
-                            <li>Evaluated datasets generated by AI models for hardware design workflows.</li>
-                            <li>Developed quantitative tools to measure hardware-relevant metrics and dataset quality.</li>
-                            <li>Collaborated with PhD researchers to assess generalization and robustness of generative design data.</li>
-                            <li>Conducted research under the guidance of Prof. Vijay Reddi.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-panel" data-panel="3">
-                        <h3 class="experience-title">Machine Learning Research Intern <span class="experience-company">@ Georgia Tech, EIC Lab</span></h3>
-                        <p class="experience-date">Jan 2024 – Jun 2024 · Atlanta, GA</p>
-                        <ul class="experience-list">
-                            <li>First-authored the peer-reviewed paper "3D Dataset Distillation," presented at the EVGA Workshop at <strong>ISCA 2024</strong>.</li>
-                            <li>Implemented NeRD's iterative pruning pipeline, computing depth reprojection and overlap masks across all view pairs per round.</li>
-                            <li>Matched full-data rendering quality using 40% of training views. Advised by Prof. Yingyan (Celine) Lin.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-panel" data-panel="4">
-                        <h3 class="experience-title">Machine Learning Research Intern <span class="experience-company">@ UC Berkeley, PALLAS Lab</span></h3>
-                        <p class="experience-date">Aug 2022 – Dec 2023 · Berkeley, CA</p>
-                        <ul class="experience-list">
-                            <li>Co-authored an arXiv paper on a copyright benchmark for diffusion-model unlearning, under Prof. Kurt Keutzer.</li>
-                            <li>Built the generation pipeline producing 18,900 images from 2,100 anchors, with scraped ingestion across four source categories.</li>
-                            <li>Implemented the CM similarity metric, combining CLIP embeddings with layer-weighted InceptionV3 Gram matrices.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Research Section -->
-        <section class="section" id="research">
-            <h2 class="section-heading"><span class="section-number">03.</span> Research &amp; Projects</h2>
-
-            <h3 class="section-subhead">Featured publication</h3>
-
-            <article class="paper">
-                <div class="paper-figure">
-                    <div class="paper-figure-frame">
-                        <img src="images/nerd-research.png" alt="NeRD: 3D dataset distillation visualization" loading="lazy">
-                    </div>
-                    <figcaption>NeRD: projection-validity and depth-consistency pruning</figcaption>
-                </div>
-                <div class="paper-body">
-                    <div class="paper-meta">
-                        <span>2024</span>
-                        <span class="paper-venue">ISCA '24 · First author</span>
-                        <span>3D ML</span>
-                    </div>
-                    <h3 class="paper-title">3D Dataset Distillation: Condensing 3D Datasets for Enhanced Data Efficiency in 3D Reconstruction.</h3>
-                    <p class="paper-authors"><strong>Aishani Singh</strong>, Jason Zhang, Renyun Li, Yonggan Fu, Yingyan (Celine) Lin.</p>
-                    <p class="paper-abstract">NeRD distills 3D datasets while keeping the NeRF model itself fixed, iteratively pruning redundant views using projection-validity and depth-consistency constraints so that independent spatial information survives. Across benchmarks, near-full reconstruction quality holds with as little as 40% of the original data, which suggests viewpoint diversity matters more than raw dataset size. Work done at Georgia Tech's Efficient and Intelligent Computing Lab.</p>
-                    <div class="paper-links">
-                        <a href="https://drive.google.com/file/d/1xyntLiMeD4FvfzRAH5PK_DmwQXaA153W/view" target="_blank" rel="noopener" class="paper-link primary">
-                            <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
-                            Read paper [PDF]
-                        </a>
-                        <a href="https://drive.google.com/file/d/1LBreonXB94B0-XxQSqHz8DOgBWGdD7wZ/view?usp=sharing" target="_blank" rel="noopener" class="paper-link">
-                            <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-                            Watch talk
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <div class="other-research">
-                <h3 class="section-subhead">Other research &amp; projects</h3>
-                <ul class="work-list" role="list">
-                    <li>
-                        <a class="work-row" href="https://arxiv.org/pdf/2403.12052" target="_blank" rel="noopener">
-                            <span class="work-year">2023</span>
-                            <span class="work-body">
-                                <span class="work-title"><em>CPDM</em>: a benchmark for diffusion-model unlearning</span>
-                                <span class="work-desc">A benchmark for testing whether diffusion models can really unlearn copyrighted work, spanning four categories: style, portrait, artistic creation, and licensed illustration. I built the generation pipeline, which produces 18,900 images from 2,100 anchors with scraped ingestion across all four source categories, and implemented the CM similarity metric, pairing CLIP embeddings with layer-weighted InceptionV3 Gram matrices alongside style leakage and FID.</span>
-                                <span class="work-meta-line">
-                                    <span>Berkeley · PALLAS Lab</span>
-                                    <span>Diffusion · Copyright · 18.9k images</span>
-                                </span>
-                            </span>
-                            <span class="work-arrow" aria-hidden="true">→</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="work-row" href="https://www.canva.com/design/DAFcTdyuwxc/offnskHkWmlww5xg7lPkwA/edit?utm_content=DAFcTdyuwxc&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton" target="_blank" rel="noopener">
-                            <span class="work-year">2023</span>
-                            <span class="work-body">
-                                <span class="work-title"><em>LiveConv</em>: real-time speech-to-speech translation on AR glasses</span>
-                                <span class="work-desc">A bidirectional English-Spanish speech-to-speech translation system that runs entirely on AR glasses, under tight on-device latency budgets. The cascaded pipeline chains a fine-tuned wav2vec 2.0 ASR front end with attention-based seq2seq translation. I trained the ASR on 7,335 hours of CommonVoice audio and the translation model on 140K sentence pairs, landing at a 10% word error rate. Won the Robby Beyers Grand Prize and Most Promising Young Scientist at the Synopsys Championship.</span>
-                                <span class="work-meta-line">
-                                    <span>Synopsys Grand Prize · 2023</span>
-                                    <span>Speech · On-device · Real-time</span>
-                                </span>
-                            </span>
-                            <span class="work-arrow" aria-hidden="true">→</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="work-row" href="https://www.canva.com/design/DAE4rzgqLIE/HdAScc4ohRFn1mUfb5cZXA/edit?utm_content=DAE4rzgqLIE&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton" target="_blank" rel="noopener">
-                            <span class="work-year">2022</span>
-                            <span class="work-body">
-                                <span class="work-title"><em>Netra</em>: on-device AI navigation aid for visually impaired users</span>
-                                <span class="work-desc">An AI smart-glasses system that gives visually impaired users spoken navigation and environmental awareness. The cascaded pipeline pairs InceptionV3-with-attention image captioning with a WaveNet text-to-speech stage, running on a Raspberry Pi at sub-2000 ms end-to-end latency. I trained captioning on MS-COCO's 330K images and TTS on 24.6 hours of speech. Won 1st Place in Physical Science &amp; Engineering at the Synopsys Championship; CSEF Finalist.</span>
-                                <span class="work-meta-line">
-                                    <span>Synopsys 1st Place · CSEF Finalist</span>
-                                    <span>Accessibility · On-device · Vision</span>
-                                </span>
-                            </span>
-                            <span class="work-arrow" aria-hidden="true">→</span>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Miscellaneous Section -->
-        <section class="section" id="misc">
-            <h2 class="section-heading"><span class="section-number">04.</span> Beyond the Lab</h2>
-
-            <p class="section-intro">
-                The lab is only part of it. Most of what I know about building things for other
-                people, I learned in a newsroom, a rehearsal room, and a legislative office.
-            </p>
-
-            <div class="beyond-grid">
-                <article class="beyond-card">
-                    <div class="beyond-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
-                    </div>
-                    <h3 class="beyond-title">Startups &amp; founders</h3>
-                    <p>Member of CMU's <strong>Undergraduate Entrepreneurship Association (UEA.x)</strong>, a cohort that meets twice weekly to support student-led startups and connect CMU founders with investors at YC, a16z, General Catalyst, and 8VC. Also part of <strong>Comma Capital's 2026 University Fellow cohort</strong>.</p>
-                </article>
-
-                <article class="beyond-card">
-                    <div class="beyond-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
-                    </div>
-                    <h3 class="beyond-title">Writing &amp; theatre</h3>
-                    <p>Managing Editor of <a href="https://harkeraquila.com/staff_name/aishani-singh/" target="_blank" rel="noopener">The Harker Aquila</a>, leading a 70+ person editorial team. Also a theatre performer and stage manager. My playwriting and journalism earned an Honorable Mention from the Alliance for Young Artists &amp; Writers.</p>
-                </article>
-
-                <article class="beyond-card">
-                    <div class="beyond-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-                    </div>
-                    <h3 class="beyond-title">Community &amp; policy</h3>
-                    <p>On the <strong>SCS Student Advisory Board</strong>, representing undergraduates in conversations with the deans and helping design events that connect students across years and majors. Previously interned with the <strong>California State Senate</strong> on accessibility and inclusive-housing policy (<a href="https://drive.google.com/file/d/1LprV8eKekz97ZgC1qSrQOvzYlJJDVHuU/view?usp=sharing" target="_blank" rel="noopener">sample work</a>).</p>
-                </article>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="section section-contact" id="contact">
-            <h2 class="section-heading"><span class="section-number">05.</span> What's Next?</h2>
-            <h3 class="contact-title">Let's connect</h3>
-            <p class="contact-description">
-                I like talking to people who are building something, researching something, or
-                arguing about where technology should go next. Research collaborations, early-stage
-                companies, student projects, or a good book recommendation: my inbox is open.
-            </p>
-            <a href="mailto:aishanis@cs.cmu.edu" class="btn btn-primary btn-large">Get In Touch</a>
-        </section>
+        <div class="stickers" aria-hidden="true">
+            <span class="sticker mini green"><img src="images/doodles/pear.svg" alt="" width="60" height="60" draggable="false"></span>
+            <span class="sticker mini blue"><img src="images/doodles/glasses.svg" alt="" width="60" height="60" draggable="false"></span>
+            <span class="sticker mini pink"><img src="images/doodles/bubbles.svg" alt="" width="60" height="60" draggable="false"></span>
+            <span class="sticker mini orange"><img src="images/doodles/robot.svg" alt="" width="60" height="60" draggable="false"></span>
+            <span class="sticker mini pink"><img src="images/doodles/masks.svg" alt="" width="60" height="60" draggable="false"></span>
+            <span class="sticker mini blue"><img src="images/doodles/capitol.svg" alt="" width="60" height="60" draggable="false"></span>
+            <span class="sticker mini green"><img src="images/doodles/comma.svg" alt="" width="60" height="60" draggable="false"></span>
+        </div>
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-social">
-            <a href="https://github.com/aishanisingh" target="_blank" aria-label="GitHub">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-            </a>
-            <a href="https://www.linkedin.com/in/aishani-singh-416336219/" target="_blank" aria-label="LinkedIn">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-            </a>
-            <a href="https://scholar.google.com/citations?hl=en&user=r7VLLYsAAAAJ" target="_blank" aria-label="Google Scholar">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l9-5-9-5-9 5 9 5z"></path><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path><path d="M12 14v7"></path></svg>
-            </a>
-            <a href="mailto:aishanis@cs.cmu.edu" aria-label="Email">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-            </a>
-        </div>
-        <p class="footer-credit">built by aishani singh</p>
-    </footer>
+    <div class="social">
+        <a href="mailto:aishanis@cs.cmu.edu" aria-label="Email"><img src="images/doodles/mail.svg" alt="" width="24" height="24"></a>
+        <a href="https://www.linkedin.com/in/aishani-singh-416336219/" aria-label="LinkedIn"><img src="images/doodles/linkedin.svg" alt="" width="24" height="24"></a>
+        <a href="https://github.com/aishanisingh" aria-label="GitHub"><img src="images/doodles/github.svg" alt="" width="24" height="24"></a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=r7VLLYsAAAAJ" aria-label="Google Scholar"><img src="images/doodles/scholar.svg" alt="" width="24" height="24"></a>
+        <a href="https://drive.google.com/file/d/1XOdCAPoCZfWrrtlHUv7fLicb7JmLMq67/view?usp=sharing" aria-label="CV"><img src="images/doodles/cv.svg" alt="" width="24" height="24"></a>
+    </div>
 
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=14"></script>
 </body>
 </html>
